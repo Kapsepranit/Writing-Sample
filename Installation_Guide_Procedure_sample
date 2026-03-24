@@ -1,14 +1,14 @@
 # Insight AnalytiX Installation Guide
 
-Use this guide to install the Insight AnalytiX node and connect it to the StorageX management console. [cite_start]This procedure ensures your node is correctly configured for data discovery and analytics.
+Use this guide to install the Insight AnalytiX node and connect it to the StorageX management console. This procedure ensures your node is correctly configured for data discovery and analytics.
 
 ## Prerequisites
 Before you begin the installation, verify that the target server meets these requirements:
 
-* [cite_start]**Operating system:** RHEL 8.x or Ubuntu 20.04 LTS.
-* [cite_start]**Hardware:** 8 vCPU, 16 GB RAM, and 100 GB available disk space.
-* [cite_start]**Network:** Ports **443** (HTTPS) and **8080** must be open for communication between the node and the StorageX server.
-* [cite_start]**Permissions:** Root or `sudo` privileges are required to execute installation scripts.
+* **Operating system:** RHEL 8.x or Ubuntu 20.04 LTS.
+* **Hardware:** 8 vCPU, 16 GB RAM, and 100 GB available disk space.
+* **Network:** Ports **443** (HTTPS) and **8080** must be open for communication between the node and the StorageX server.
+* **Permissions:** Root or `sudo` privileges are required to execute installation scripts.
 
 ---
 
